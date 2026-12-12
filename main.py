@@ -8,8 +8,9 @@ characters) and prints it to stdout.
 import os
 
 LINE = (
-    "Your session has expired. Your unsaved work just filed for divorce. "
-    "Please log in again to fight for custody."
+    "Your session has expired. Your unsaved work just filed for divorce, "
+    "took the 47 open tabs, and changed the password. "
+    "Log in again to fight for custody."
 )
 
 
